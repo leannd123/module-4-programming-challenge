@@ -52,7 +52,7 @@ public class LinkedQueue<E> implements SimpleQueue<E> {
     public boolean isEmpty() {
         return size == 0;
     }
-  
+
     @Override
     public void enqueue(E element) {
         Node<E> newNode = new Node<>(element, null);
@@ -93,7 +93,7 @@ public class LinkedQueue<E> implements SimpleQueue<E> {
         ensureNotEmpty();
         return head.element;   // look only, change nothing
     }
-  
+
     @Override
     public void clear() {
         head = null;
