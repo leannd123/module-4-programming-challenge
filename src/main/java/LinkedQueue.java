@@ -13,7 +13,7 @@ import java.util.NoSuchElementException;
  *   2. If size is 0, then head and tail are both null.
  *   3. If size is greater than 0, then head and tail are both not null.
  *   4. If size is 1, then head and tail are the same node.
- *   5. tail.next is always null.
+ *   5. If the queue is nonempty, tail.next is null.
  *   6. The number of nodes you can reach from head equals size.
  *
  * Null elements are allowed. An empty queue is reported with
