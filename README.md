@@ -170,3 +170,13 @@ The analysis addresses:
 ## AI-Use Disclosure
 
 I completed the Java implementation, application, and JUnit tests independently. I used ChatGPT only after completing my work to review it against the assignment rubric, check for potential errors, and identify missing submission requirements. No AI was used to generate my Java code or tests. I independently compiled and tested my program in BlueJ, with all 19 tests passing and zero errors or failures. I take responsibility for my submitted work.
+
+## GitHub Repository
+
+https://github.com/leannd123/module-4-programming-challenge
+
+## Author
+
+LeAnn Johnson  
+CSC 223  
+Module 4 Programming Challenge
